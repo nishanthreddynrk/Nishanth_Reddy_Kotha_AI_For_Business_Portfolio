@@ -2,7 +2,7 @@
 
 **Student Name: Nishanth Reddy Kotha**<br>
 **University: Southwest Baptist University**<br>
-**Portfolio: Applied Artificial Intelligence and Machine Learning**<br>
+**Portfolio: Applied AI**<br>
 
 ---
 
